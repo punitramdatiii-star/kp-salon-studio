@@ -1,0 +1,14 @@
+{
+  "name": "kp-salon-nail-studio-native-node",
+  "version": "2.0.0",
+  "private": true,
+  "description": "KP SALON & NAIL STUDIO using native Node.js HTTP and MongoDB native driver only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed:admin": "node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
